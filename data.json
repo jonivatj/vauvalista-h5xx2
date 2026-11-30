@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-23T16:06:23+00:00",
+ "generatedAt": "2026-11-30T16:06:54+00:00",
  "items": [
   {
    "name": "Leikkimatto tai vauvajumppa",
@@ -29,35 +29,35 @@
      "price": 519.9,
      "shop": "Wauva",
      "url": "https://www.wauva.com/tuotteemme/cybex-cloud-t-i-size-turvakaukalo-starttipaketti-base-t-jalustalla-plus-coconut-brown/p/526001650-P/",
-     "caveat": "Wauvan Coconut Brown -paketti on 23.11. loppuunmyyty; A-T Lastenturvalla Plus-paketti 509,90 € ennakkotilauksena (toimitus 1–30 arkipv).",
+     "caveat": "Wauvan Coconut Brown on loppuunmyyty; A-T Lastenturvan -10 % (494,91 €) ja Cybexin Black Friday (509,90 €) päättyvät 30.11.",
      "offers": [
       {
        "shop": "Wauva",
        "price": 519.9,
        "url": "https://www.wauva.com/tuotteemme/cybex-cloud-t-i-size-turvakaukalo-starttipaketti-base-t-jalustalla-plus-coconut-brown/p/526001650-P/",
-       "checked": "2026-11-23",
-       "note": "PLUS Coconut Brown, alennus (ovh 549,90 €), poistuva tuote, LOPPUUNMYYTY (0 kpl, ei jälkitoimitusta)."
+       "checked": "2026-11-30",
+       "note": "PLUS Coconut Brown, alennus (ovh 549,90 €), nyt loppuunmyyty (poistuva tuote, 0 kpl)."
       },
       {
        "shop": "A-T Lastenturva",
-       "price": 509.9,
+       "price": 494.91,
        "url": "https://www.lastenturva.fi/lapselle/cybex-cloud-t-i-size-turvakaukalo-ja-telakka/p/406384640223/",
-       "checked": "2026-11-23",
-       "note": "Kaukalo + telakka, Plus Sepia Black / Mirage Grey 509,90 € (ovh 549,90; ei Coconut Brown); ei-Plus 479,90 €; nyt ennakkotilaus, toimitus 1–30 arkipv."
-      },
-      {
-       "shop": "Crocoliini",
-       "price": 549.9,
-       "url": "https://www.crocoliini.fi/product/3588/cybex-cloud-t-i-size-plus",
-       "checked": "2026-11-23",
-       "note": "Summahinta: Cloud T i-Size Plus 289,95 € (ei alennusta, toimitus 21 pv; ei Coconut Brown) + Base T 259,95 € (Base T:n hinta 19.11., ei tarkistettu 23.11.)."
+       "checked": "2026-11-30",
+       "note": "Kaukalo + telakka, Plus Sepia Black / Mirage Grey -10 % 30.11. asti (ovh 549,90; ei Coconut Brown); ei-Plus Mirage Grey 467,91 €; ennakkotilaus, toimitus 1–30 arkipv."
       },
       {
        "shop": "Cybex (oma verkkokauppa)",
        "price": 509.9,
        "url": "https://www.cybex-online.com/fi/fi/p/set-st-pl-priam-5-style.html",
-       "checked": "2026-11-23",
-       "note": "Summahinta Priam-setin lisätuotteina: Cloud T Plus Mirage Grey 269,95 € (ennen 289,95) + Base T 239,95 € (ennen 259,95); erikseen Base T 259,95 €. Black Friday -kampanja 30.11. asti (kaukalo -9 % + kesäsuoja)."
+       "checked": "2026-11-30",
+       "note": "Summahinta Priam-setin lisätuotteina: Cloud T Plus Mirage Grey 269,95 € (ennen 289,95) + Base T 239,95 € (ennen 259,95); Black Friday päättyy 30.11. illalla."
+      },
+      {
+       "shop": "Crocoliini",
+       "price": 549.9,
+       "url": "https://www.crocoliini.fi/product/3588/cybex-cloud-t-i-size-plus",
+       "checked": "2026-11-30",
+       "note": "Summahinta: Cloud T i-Size Plus 289,95 € (tarkistettu 30.11., ei alennusta, toimitus 21 pv; ei Coconut Brown) + Base T 259,95 € (hinta 19.11., Base T:tä ei tarkistettu 30.11.)."
       }
      ],
      "history": [
@@ -116,24 +116,32 @@
       {
        "date": "2026-11-23",
        "price": 509.9
+      },
+      {
+       "date": "2026-11-26",
+       "price": 494.91
+      },
+      {
+       "date": "2026-11-30",
+       "price": 494.91
       }
      ],
      "tori": {
-      "checked": "2026-11-23",
+      "checked": "2026-11-30",
       "range": {
-       "max": 300,
-       "min": 300,
+       "max": 270,
+       "min": 270,
        "n": 1
       },
-      "warning": "Käytettyä turvakaukaloa ei suositella, koska kolarihistoriaa ei voi tietää. Muut viikon Cloud T -ilmoitukset (esim. 48319864, 48658136, 47942631) ovat pelkkiä kaukaloita.",
+      "warning": "Käytettyä turvakaukaloa ei suositella, koska kolarihistoriaa ei voi tietää. Edellinen löytö 49096049 ei enää näy; muut viikon Cloud T -ilmoitukset (50626055, 50357046, 50597454) ovat pelkkiä kaukaloita.",
       "pick": {
-       "title": "Cybex turvakaukalo, Cybex Cloud T i-Size 45-87cm, Sepia Black + isofix 360° jalusta",
-       "price": 300,
-       "location": "Kivistö, Vantaa",
-       "date": "2026-11-21",
-       "condition": "Hyvä; kuomussa pieniä naarmuja, ostettu n. 2 v sitten, käytetty yli vuoden kahdella lapsella.",
-       "url": "https://www.tori.fi/recommerce/forsale/item/49096049",
-       "why": "Ainoa viikon Cloud T + 360°-isofix-jalusta -paketti Uudellamaalla; jalustan mallia (Base T) ei nimetä, ja ilmoitus-id viittaa lokakuussa julkaistuun, uusittuun ilmoitukseen."
+       "title": "Cybex Cloud t turvakaukalo + telakka",
+       "price": 270,
+       "location": "Koskela, Helsinki",
+       "date": "2026-11-29",
+       "condition": "Myyjän mukaan kolaroimaton ja hyvin hoidettu; musta, ikää ja ostovuotta ei kerrottu.",
+       "url": "https://www.tori.fi/recommerce/forsale/item/50590512",
+       "why": "Viikon ainoa Cloud T + telakka -paketti Uudellamaalla ja ilmoitettu kolarittomaksi; telakan mallia (Base T?) ei nimetä, varmista ennen ostoa."
       }
      }
     }
@@ -150,17 +158,17 @@
     {
      "model": "Mon Lit Cabane 7-in-1",
      "variant": "Vintage",
-     "price": 532,
+     "price": 560,
      "shop": "Mon Lit Cabane",
      "url": "https://monlitcabane.com/fi/vauvansanky/9478-muunneltava-7-in-1-suorakulmainen-kehto-patjalla-vintage.html",
-     "caveat": "Hintaan sisältyy kolmiosainen patja (paksumpi 10 cm lisäpatja 152 € erikseen); Vintage on 19.11. loppu varastosta eikä toimituskuluja kerrota.",
+     "caveat": "Hintaan sisältyy kolmiosainen patja (paksumpi 10 cm lisäpatja nyt 160 € erikseen); toimituskuluja ei kerrota.",
      "offers": [
       {
        "shop": "Mon Lit Cabane",
-       "price": 532,
+       "price": 560,
        "url": "https://monlitcabane.com/fi/vauvansanky/9478-muunneltava-7-in-1-suorakulmainen-kehto-patjalla-vintage.html",
-       "checked": "2026-11-19",
-       "note": "7-in-1 vauvansänky Vintage, kolmiosainen patja sisältyy; alennus 5 % (norm. 560 €); 19.11. loppu varastosta (ilmoitus saatavuudesta mahdollinen)"
+       "checked": "2026-11-30",
+       "note": "7-in-1 vauvansänky Vintage, kolmiosainen patja sisältyy; ei alennusta (Cyber Monday -banneri ei koske hintaa); varastossa, lähetys 7–10 arkipäivässä, arvioitu toimitus 3.–14.12."
       }
      ],
      "history": [
@@ -215,14 +223,22 @@
       {
        "date": "2026-11-19",
        "price": 532
+      },
+      {
+       "date": "2026-11-26",
+       "price": 560
+      },
+      {
+       "date": "2026-11-30",
+       "price": 560
       }
      ],
      "tori": {
-      "checked": "2026-11-19",
+      "checked": "2026-11-30",
       "range": {
        "n": 0
       },
-      "warning": "Haulla \"mon lit cabane\" ei ollut Uudellamaalla yhtään ilmoitusta 19.11.2026, eikä haku \"7-in-1 vauvansänky\" tuonut tätä mallia. Käytetyssä sängyssä patjan hygieniaa ei voi varmistaa, joten uusi patja on turvallisin valinta."
+      "warning": "Haulla \"mon lit cabane\" ei ollut Uudellamaalla yhtään ilmoitusta 30.11.2026. Käytetyssä sängyssä patjan hygieniaa ei voi varmistaa, joten uusi patja on turvallisin valinta."
      }
     },
     {
@@ -230,27 +246,27 @@
      "price": 568.65,
      "shop": "Lastentarvike",
      "url": "https://www.lastentarvike.fi/tuotteet/stokke-sleepi-bed-pinnasanky-v3.html",
-     "caveat": "Lastentarvikkeella 568,65 € (-100,35 €), mutta kaikki värit ovat yhä loppu; Stokken omasta kaupasta saa varastosta 669 €:lla (toimitus 1.12. alkaen, kaupan päälle unipussi). Patja, pyörät ja lakanat erikseen.",
+     "caveat": "Lastentarvikkeella 568,65 € (-100,35 €), mutta kaikki värit ovat yhä loppu; Stokken omasta kaupasta saa varastosta 669 €:lla (toimitus 8.12. alkaen, kaupan päälle unipussi). Patja, pyörät ja lakanat erikseen.",
      "offers": [
       {
        "shop": "Lastentarvike",
        "price": 568.65,
        "url": "https://www.lastentarvike.fi/tuotteet/stokke-sleepi-bed-pinnasanky-v3.html",
-       "checked": "2026-11-23",
-       "note": "Valkoinen, Warm Brown ja Natural; alennus 100,35 € (norm. 669 €); kaikki värit loppu kaikista 18 myymälästä, saatavuusarvio 23.11."
+       "checked": "2026-11-30",
+       "note": "Valkoinen, Warm Brown ja Natural; Black Week -alennus 100,35 € (norm. 669 €), päättymispäivää ei kerrota; kaikki värit loppu kaikista 18 myymälästä"
       },
       {
        "shop": "Stokke (oma verkkokauppa)",
        "price": 669,
        "url": "https://www.stokke.com/FIN/en-fi/nursery/stokke-sleepi/5914.html",
-       "checked": "2026-11-23",
-       "note": "Natural, White tai Warm Brown; ei alennusta, Black Friday -kaupan päälle Done by Deer -unipussi (arvo enint. 44 €); varastossa, toimitus 1.12. alkaen; patja erikseen"
+       "checked": "2026-11-30",
+       "note": "Natural, White tai Warm Brown; ei alennusta, Black Friday -kaupan päälle Done by Deer -unipussi (arvo enint. 44 €); varastossa, toimitus 8.12. alkaen; patja erikseen"
       },
       {
        "shop": "Crocoliini",
        "price": 669,
        "url": "https://www.crocoliini.fi/product/3717/stokke-sleepi-v3-pinnasanky",
-       "checked": "2026-11-23",
+       "checked": "2026-11-30",
        "note": "White, Natural tai Warm Brown; ei alennusta; tilattavissa, toimitus n. 21 pv; patja erikseen"
       },
       {
@@ -258,7 +274,7 @@
        "price": 669,
        "url": "https://www.lastenturva.fi/kotiin/stokke-sleepi-bed-pinnasanky-120-cm-patjalla/p/954587451/",
        "checked": "2026-10-17",
-       "note": "Warm Brown; osoitteessa lukee 'patjalla', mutta vertailusivujen mukaan patja ostetaan erikseen; ei tarkistettu 23.11. (rajapinta ei vastannut)"
+       "note": "Warm Brown; osoitteessa lukee 'patjalla', mutta vertailusivujen mukaan patja ostetaan erikseen; ei tarkistettu 30.11. (rajapinta ei vastannut)"
       }
      ],
      "history": [
@@ -317,24 +333,32 @@
       {
        "date": "2026-11-23",
        "price": 568.65
+      },
+      {
+       "date": "2026-11-26",
+       "price": 568.65
+      },
+      {
+       "date": "2026-11-30",
+       "price": 568.65
       }
      ],
      "tori": {
-      "checked": "2026-11-23",
+      "checked": "2026-11-30",
       "range": {
-       "max": 550,
-       "min": 130,
-       "n": 6
+       "max": 750,
+       "min": 300,
+       "n": 4
       },
-      "warning": "Yhdessäkään ilmoituksessa sukupolvea ei mainita; 50164099 (300 €) on ostettu 2022 ja voi olla V2, ja 50124110 sekä 33026470 ovat pelkkiä \"Stokke pinnasänky\" -ilmoituksia. Varattu 50316899 ja pelkät Mini-sängyt ja tarvikkeet jätettiin pois. Käytetyn patjan hygieniaa ei voi varmistaa, joten uusi patja on turvallisin valinta.",
+      "warning": "Ilmoitussivuilta saatiin vain osa tiedoista; 50164099 (300 €, Latokaski) on ostettu 2022 ja voi olla V2, käytetty kahdella lapsella ja purettu osiin, ja 50241325 (400 €, Mini + Junior) on ilman ruuveja. Pelkät Mini-sängyt, patjat ja tarvikkeet jätettiin pois. Käytetyn patjan hygieniaa ei voi varmistaa, joten uusi patja on turvallisin valinta.",
       "pick": {
-       "title": "Stokke Sleepi (mini + sleepi)",
-       "price": 550,
-       "location": "Jupperi, Espoo",
-       "date": "2026-11-23",
-       "condition": "Ostettu uutena, siisti (myyjän mukaan); valkoinen; sukupolvi ei selviä. Mini- ja sänkyvaihe, käyttöikä vastasyntyneestä n. 5-vuotiaaksi.",
-       "url": "https://www.tori.fi/recommerce/forsale/item/50318780",
-       "why": "Ainoa viikon kokonainen setti, jonka kunto on kerrottu ja joka on ostettu uutena; kysy ennen ostoa, onko se V3. Vaihtoehtona 50320433 (500 €, Kaitalahti, valkoinen, molemmat patjat, kunto ei kerrottu)."
+       "title": "Stokke sleepi, hazy grey -väri",
+       "price": 350,
+       "location": "Anttila, Porvoo",
+       "date": "2026-11-29",
+       "condition": "Hazy Grey on V3-sukupolven väri; kankaat pesty hajusteettomasti; ikää ja tarkkaa kuntoa ei kerrota. Halutessaan mukaan Villa&Peite-patja ja -patjansuoja sekä Marimekon reunus.",
+       "url": "https://www.tori.fi/recommerce/forsale/item/50432895",
+       "why": "Edelleen halvin todennäköinen V3 (noin 60 % Lastentarvikkeen alennushinnasta); kysy ikä, kunto ja sisältyykö Mini-vaihe. Vaihtoehtona 50455192 (750 €, Itäkeskus, V3 vuodelta 2025, ostettu uutena, mutta hinta yli uuden sängyn)."
       }
      }
     }
@@ -360,22 +384,22 @@
        "shop": "Verkkokauppa.com",
        "price": 228,
        "url": "https://www.verkkokauppa.com/fi/product/922411/BabyBjorn-Bouncer-Balance-Soft-Woven-sitteri-jersey-light-be",
-       "checked": "2026-11-23",
-       "note": "Jersey light beige; normaalihinta, ei Black Week -alennusta; 10 kpl noudettavissa"
+       "checked": "2026-11-30",
+       "note": "Jersey light beige; normaalihinta, ei Black Friday -alennusta; 10 kpl lähetettävissä"
       },
       {
        "shop": "Prisma",
        "price": 189,
        "url": "https://www.prisma.fi/tuotteet/111144865/babybjorn-sitteri-balance-soft-kolmikangas-hiekanharmaa-111144865",
-       "checked": "2026-11-23",
-       "note": "Balance Soft kolmikangas, hiekanharmaa (eri väri); verkkokaupan hinta, ei asiakasomistaja-alennusta"
+       "checked": "2026-11-30",
+       "note": "Balance Soft kolmikangas, hiekanharmaa (eri väri); verkkokaupan hinta, ei asiakasomistajahintaa"
       },
       {
        "shop": "Jollyroom",
        "price": 219.9,
        "url": "https://hintaseuranta.fi/sitterit/babybjorn-balance-soft-sitteri/9441803",
        "checked": "2026-10-26",
-       "note": "Balance Soft kudottu trikoo, sininen/harmaa (eri väri); hinta hintaseuranta.fi:n kautta; ei tarkistettu 23.11. (hintaseuranta.fi ei vastannut)"
+       "note": "Balance Soft kudottu trikoo, sininen/harmaa (eri väri); hinta hintaseuranta.fi:n kautta; ei tarkistettu 23.11. eikä 26.11. (hintaseuranta.fi ei vastannut); ei tarkistettu 30.11."
       }
      ],
      "history": [
@@ -418,24 +442,32 @@
       {
        "date": "2026-11-23",
        "price": 189
+      },
+      {
+       "date": "2026-11-26",
+       "price": 189
+      },
+      {
+       "date": "2026-11-30",
+       "price": 189
       }
      ],
      "tori": {
-      "checked": "2026-11-23",
+      "checked": "2026-11-30",
       "range": {
        "max": 90,
-       "min": 90,
-       "n": 1
+       "min": 70,
+       "n": 2
       },
-      "warning": "Viikolla on useita mallinimettömiä BabyBjörn-sittereitä (30–100 €), joita ei voitu varmistaa Balance Softeiksi; kangastyyppiä (Woven/Jersey vai mesh) ei kerrottu.",
+      "warning": "Viikolla on lisäksi kymmeniä mallinimettömiä BabyBjörn-sittereitä (30–150 €), joita ei voitu varmistaa Balance Softeiksi; avattu harmaa jersey -sitteri (Finnoo) oli Bliss.",
       "pick": {
-       "title": "BabyBjörn Balance Soft -sitteri + lelukaari",
-       "price": 90,
-       "location": "Kannelmäki, Helsinki",
-       "date": "2026-11-20",
-       "condition": "Kahden lapsen käyttämä, myyjän mukaan hyvässä kunnossa, ehjä ja kaikki toimii; mukana lelukaari. Kangastyyppi ei selvinnyt.",
-       "url": "https://www.tori.fi/recommerce/forsale/item/50140670",
-       "why": "Ainoa viikon ilmoitus, joka on varmasti Balance Soft; hyvä kunto ja lelukaari mukana, noin 100 € halvempi kuin uutena."
+       "title": "Baby Björn sitteri",
+       "price": 70,
+       "location": "Riihikallio, Tuusula",
+       "date": "2026-11-29",
+       "condition": "Myyjän mukaan hyvässä kunnossa; beige Balance Soft, lelukaari mukana. Ikä ja kangastyyppi eivät selvinneet.",
+       "url": "https://www.tori.fi/recommerce/forsale/item/50398131",
+       "why": "Kuvauksen mukaan Balance Soft, hyvä kunto ja lelukaari mukana; 20 € halvempi kuin Kannelmäen kahden lapsen käyttämä 90 €:n sitteri. Vain nouto Tuusulasta (tai Käpylän asemalta)."
       }
      }
     }
@@ -461,15 +493,15 @@
        "shop": "Lasten Satumetsä",
        "price": 49.95,
        "url": "https://www.lastensatumetsa.fi/products/woodies-hoitoalusta-70x40cm-boho-beige",
-       "checked": "2026-11-23",
-       "note": "Woodies 70x40x9 cm, Boho beige; heti varastosta; ei alennusta."
+       "checked": "2026-11-30",
+       "note": "Woodies 70x40 cm, Boho beige; heti varastosta; ei alennusta."
       },
       {
        "shop": "Lasten Satumetsä",
        "price": 49.95,
        "url": "https://www.lastensatumetsa.fi/products/woodies-hoitoalusta-meadow",
-       "checked": "2026-11-23",
-       "note": "Woodies 70x40x9 cm, White Meadow (eri väri); tilattavissa; ei alennusta."
+       "checked": "2026-11-30",
+       "note": "White Meadow (eri väri), 70x40 cm; tilattavissa; ei alennusta."
       }
      ],
      "history": [
@@ -524,14 +556,22 @@
       {
        "date": "2026-11-23",
        "price": 49.95
+      },
+      {
+       "date": "2026-11-26",
+       "price": 49.95
+      },
+      {
+       "date": "2026-11-30",
+       "price": 49.95
       }
      ],
      "tori": {
-      "checked": "2026-11-23",
+      "checked": "2026-11-30",
       "range": {
        "n": 0
       },
-      "warning": "Uudellamaalla ei ollut Woodies-hoitoalustoja myynnissä 16.–23.11.2026 (haut: woodies hoitoalusta, woodies). Hygienia: käytetty hoitoalusta pitää pestä tai desinfioida ennen käyttöä."
+      "warning": "Uudellamaalla ei ollut Woodies-hoitoalustoja myynnissä 23.–30.11.2026 (haku: woodies hoitoalusta). Hygienia: käytetty hoitoalusta pitää pestä tai desinfioida ennen käyttöä."
      }
     }
    ],
@@ -555,7 +595,7 @@
        "shop": "IKEA",
        "price": 29.99,
        "url": "https://www.ikea.com/fi/fi/p/len-imetystyyny-harmaa-20400243/",
-       "checked": "2026-11-23",
+       "checked": "2026-11-30",
        "note": "LEN, harmaa, 60x50x18 cm; ei alennusta; verkkosaatavuus ei näkynyt."
       }
      ],
@@ -615,24 +655,32 @@
       {
        "date": "2026-11-23",
        "price": 29.99
+      },
+      {
+       "date": "2026-11-26",
+       "price": 29.99
+      },
+      {
+       "date": "2026-11-30",
+       "price": 29.99
       }
      ],
      "tori": {
-      "checked": "2026-11-23",
+      "checked": "2026-11-30",
       "range": {
-       "max": 20,
-       "min": 5,
-       "n": 2
+       "max": 10,
+       "min": 10,
+       "n": 1
       },
       "warning": "Hygienia: pese tyyny ja päällinen 60 °C:ssa ennen käyttöä.",
       "pick": {
-       "title": "Ikean LEN-imetystyyny",
-       "price": 5,
-       "location": "Aurinkolahti, Helsinki",
-       "date": "2026-11-20",
-       "condition": "Myyjän mukaan erittäin hyvä kunto; ikää tai pesua ei mainita.",
-       "url": "https://www.tori.fi/recommerce/forsale/item/50159066",
-       "why": "Erittäin hyvä kunto ja vain 5 €, selvästi halvempi kuin 20 € Kilon ilmoitus. Kysy ikä ja onko päällinen mukana."
+       "title": "IKEA LEN imetystyyny, harmaa, 60 × 50 × 18 cm",
+       "price": 10,
+       "location": "Espoonlahti (Laurinlahti), Espoo",
+       "date": "2026-11-28",
+       "condition": "Kuntoa, ikää tai pesua ei mainita; irrotettava vetoketjullinen päällinen.",
+       "url": "https://www.tori.fi/recommerce/forsale/item/50524099",
+       "why": "Ainoa viikon varmasti LEN-mallin ilmoitus, kolmannes uuden hinnasta; kysy kunto ennen noutoa. Kilon 20 €:n ilmoitus (18.11.) on yhä myynnissä mutta yli viikon vanha."
       }
      }
     }
@@ -652,21 +700,21 @@
      "price": 1569.65,
      "shop": "Wauva",
      "url": "https://www.wauva.com/tuotteemme/cybex-priam-style-lastenvaunut-chrome-brown-coconut-brown/p/526000201-PYCBR/",
-     "caveat": "Wauvassa enää 1 kpl varastossa; Cybexin oma kauppa antaa 30.11. asti Priam Style -setin (1 619,85 €) kaupan päälle Platinum-lämpöpussin (159,95 €).",
+     "caveat": "Cybexin oma kauppa antaa Priam Style -setin (1 619,85 €) ostajalle Black Friday -lahjana lämpöpussin vain 30.11. iltaan asti.",
      "offers": [
       {
        "shop": "Wauva",
        "price": 1569.65,
        "url": "https://www.wauva.com/tuotteemme/cybex-priam-style-lastenvaunut-chrome-brown-coconut-brown/p/526000201-PYCBR/",
-       "checked": "2026-11-23",
-       "note": "Priam Style, Chrome-Brown / Coconut Brown, ei alennusta; varastossa 1 kpl (jälkitilaus mahdollinen), toimitus 1–2 arkipv."
+       "checked": "2026-11-30",
+       "note": "Priam Style, Chrome-Brown / Coconut Brown, ei alennusta; varastossa 2 kpl, toimitus 1–2 arkipv."
       },
       {
        "shop": "Cybex (oma verkkokauppa)",
        "price": 1619.85,
        "url": "https://www.cybex-online.com/fi/fi/p/set-st-pl-priam-5-style.html",
-       "checked": "2026-11-23",
-       "note": "Priam Style -setti (runko 859,95 + Fold Lux -koppa 489,95 + istuinpaketti 269,95), ei alennusta, mutta Black Friday -lahjana Platinum-lämpöpussi 30.11. asti; sivulla Rosegold / Sepia Black."
+       "checked": "2026-11-30",
+       "note": "Priam Style -setti (runko 859,95 + Fold Lux -koppa 489,95 + istuinpaketti 269,95), ei alennusta; Black Friday -lahjat (lämpöpussi ym.) päättyvät 30.11. illalla; sivulla Rosegold / Sepia Black."
       }
      ],
      "history": [
@@ -725,14 +773,22 @@
       {
        "date": "2026-11-23",
        "price": 1569.65
+      },
+      {
+       "date": "2026-11-26",
+       "price": 1569.65
+      },
+      {
+       "date": "2026-11-30",
+       "price": 1569.65
       }
      ],
      "tori": {
-      "checked": "2026-11-23",
+      "checked": "2026-11-30",
       "range": {
        "n": 0
       },
-      "warning": "Uudellamaalla ei 16.–23.11.2026 yhtään Priam Style -ilmoitusta (haku: priam style). Viikon Priam-ilmoitukset ovat Priam V4 / Priam 3 / e-Priam -malleja (esim. 49486669 ja 49988703 Priam V4), eivät Style-mallistoa; 49983493 on ostoilmoitus."
+      "warning": "Uudellamaalla ei 23.–30.11.2026 yhtään Priam Style -ilmoitusta (haku: priam style). Viikon Priam-ilmoitukset ovat Priam V3 / V4 / Priam 4 -malleja tai osia (esim. 50611964, 50588417, 50405445)."
      }
     }
    ],
@@ -771,29 +827,29 @@
        "shop": "Wauva",
        "price": 129,
        "url": "https://www.wauva.com/tuotteemme/stokke-tripp-trapp-newborn-set-vastasyntyneelle-vauvalle-grey-white/p/526101/",
-       "checked": "2026-11-23",
-       "note": "Grey/White; aiempi alennus (116,10 €) päättynyt, ei alennusta; tilattavissa, toimitus n. 2–19 arkipv."
+       "checked": "2026-11-30",
+       "note": "Grey/White; ei alennusta; tilattavissa, toimitus n. 2–19 arkipv."
       },
       {
        "shop": "Crocoliini",
        "price": 129,
        "url": "https://www.crocoliini.fi/product/1889/stokke-tripp-trapp-newborn-set",
-       "checked": "2026-11-23",
+       "checked": "2026-11-30",
        "note": "Grey varastossa, Anthracite tilaustuote (21 pv); ei alennusta."
       },
       {
        "shop": "Stokke (oma verkkokauppa)",
        "price": 129,
        "url": "https://www.stokke.com/FIN/en-fi/accessories/tripp-trapp-accessories/5261.html",
-       "checked": "2026-11-23",
-       "note": "Grey, Anthracite ja Vanilla White; ei alennusta, varastossa, toimitus 27.11. alkaen."
+       "checked": "2026-11-30",
+       "note": "Grey, Anthracite ja Vanilla White; ei alennusta, varastossa, toimitus 8.12. alkaen."
       },
       {
        "shop": "A-T Lastenturva",
        "price": 129,
        "url": "https://hintaseuranta.fi/syottotuolit/stokke-tripp-trapp-newborn-set/470899",
        "checked": "2026-10-26",
-       "note": "Hinta hintaseuranta.fi:stä (päivitetty 26.10.), väri ei tiedossa; ei tarkistettu 23.11."
+       "note": "Hinta hintaseuranta.fi:stä (päivitetty 26.10.), väri ei tiedossa; ei tarkistettu 23.11., 26.11. eikä 30.11."
       }
      ],
      "history": [
@@ -852,24 +908,32 @@
       {
        "date": "2026-11-23",
        "price": 129
+      },
+      {
+       "date": "2026-11-26",
+       "price": 129
+      },
+      {
+       "date": "2026-11-30",
+       "price": 129
       }
      ],
      "tori": {
-      "checked": "2026-11-23",
+      "checked": "2026-11-30",
       "range": {
-       "max": 82,
+       "max": 90,
        "min": 35,
-       "n": 10
+       "n": 16
       },
-      "warning": "Pois jätettiin varatut, vuokrailmoitukset, Steps- ja Nomi-setit, epäselvä \"new born osa\" (50268255) ja 15.11. tai aiemmin julkaistut; 50096389 on vanhempaa mallia. Pese pehmusteet ennen käyttöä; gone-luku on arvio.",
+      "warning": "Pois jätettiin varattu 50365937, Steps-mallin setit, tuolipaketti 50561609, kylpyammeen tuki 50492697 ja 22.11. tai aiemmin julkaistut; 50632405:ssä on pesussa lähtemätön tahra. Edellinen pick 50248488 (22.11.) on yhä myynnissä. Pese pehmusteet ennen käyttöä.",
       "pick": {
        "title": "Stokke newborn set",
-       "price": 70,
-       "location": "Kamppi - Ruoholahti, Helsinki",
-       "date": "2026-11-19",
-       "condition": "Myyjän mukaan virheetön, harmaa, pesty hajusteettomalla pesuaineella; savuton ja eläimetön koti. Ikää ja mallia ei kerrota.",
-       "url": "https://www.tori.fi/recommerce/forsale/item/50131312",
-       "why": "Edelleen myynnissä ja paras kerrottu kunto, 59 € alle uuden. Vaihtoehdot: 50311485 (70 €, Munkkiniemi, hyväkuntoinen ja tahraton, mukana lelukaari, käytetty kahdella lapsella) ja 50290063 (80 €, Kallio, todella hyväkuntoinen)."
+       "price": 55,
+       "location": "Pihlajamäki, Helsinki",
+       "date": "2026-11-30",
+       "condition": "Tripp Trappin Newborn Set, beige/pellavanvärinen pehmuste ja lelukaari; myyjän mukaan toiminut hyvin, ikää ei kerrota.",
+       "url": "https://www.tori.fi/recommerce/forsale/item/50631767",
+       "why": "Tripp Trapp -yhteensopivuus vahvistettu ja lelukaari mukana, 74 € alle uuden. Vaihtoehdot: 50584591 (35 €, Suurmetsä, valjaat ja lelukaari, mutta sopii \"ainakin vanhempaan malliin\") ja 50586354 (45 €, Järvenpää, lelukaari, kuntoa ei kerrota)."
       }
      }
     }
@@ -886,37 +950,37 @@
     {
      "model": "Magic The Original vaipparoskis",
      "variant": "Majestic White",
-     "price": 63.9,
+     "price": 57.51,
      "shop": "A-T Lastenturva",
      "url": "https://www.lastenturva.fi/lapselle/magic-the-original-vaipparoskis-majestic-white/p/9501356968842/",
-     "caveat": "Vaunulassa sama malli on alennuksessa 53,36 €, noin 10 € halvempi kuin A-T Lastenturvassa.",
+     "caveat": "A-T Lastenturvan -10 % (57,51 €) päättyy 30.11.2026; Vaunulassa sama malli 53,36 €.",
      "offers": [
       {
        "shop": "Vaunula",
        "price": 53.36,
        "url": "https://www.vaunula.fi/fi/tuote/vaipparoskis-magic-white",
-       "checked": "2026-11-23",
-       "note": "Magic Majestic, valkoinen (sama malli); -11 % (ovh 59,95 €); varastossa, toimitus 2–4 arkipv."
+       "checked": "2026-11-30",
+       "note": "Magic Majestic, valkoinen (sama malli); -11 % (ovh 59,95 €), päättymispäivää ei kerrottu; varastossa."
       },
       {
        "shop": "A-T Lastenturva",
-       "price": 63.9,
+       "price": 57.51,
        "url": "https://www.lastenturva.fi/lapselle/magic-the-original-vaipparoskis-majestic-white/p/9501356968842/",
-       "checked": "2026-11-23",
-       "note": "Majestic White; ei alennusta; varastossa yli 3 kpl."
+       "checked": "2026-11-30",
+       "note": "Majestic White; -10 % (ovh 63,90 €) voimassa 30.11.2026 asti; varastossa 2 kpl (verkko + Vantaa)."
       },
       {
        "shop": "Verkkokauppa.com",
        "price": 64.99,
        "url": "https://www.verkkokauppa.com/fi/product/901537/Magic-Majestic-vaipparoskis-valkoinen",
-       "checked": "2026-11-23",
-       "note": "Magic Majestic, valkoinen (sama malli); ei alennusta; 2 kpl lähetettävissä."
+       "checked": "2026-11-30",
+       "note": "Magic Majestic, valkoinen (sama malli); ei alennusta; 1 kpl lähetettävissä."
       },
       {
        "shop": "Muksumassi",
        "price": 69.95,
        "url": "https://muksumassi.fi/lastentarvikkeet/tarvikkeet/magic-vaipparoskis/",
-       "checked": "2026-11-23",
+       "checked": "2026-11-30",
        "note": "Ei alennusta; ei varastossa, vain jälkitoimituksena."
       }
      ],
@@ -976,24 +1040,22 @@
       {
        "date": "2026-11-23",
        "price": 53.36
+      },
+      {
+       "date": "2026-11-26",
+       "price": 53.36
+      },
+      {
+       "date": "2026-11-30",
+       "price": 53.36
       }
      ],
      "tori": {
-      "checked": "2026-11-23",
+      "checked": "2026-11-30",
       "range": {
-       "max": 30,
-       "min": 30,
-       "n": 1
+       "n": 0
       },
-      "pick": {
-       "title": "Magic-vaipparoskis, valkoinen",
-       "price": 30,
-       "location": "Lauttasaari, Helsinki",
-       "date": "2026-11-23",
-       "condition": "Ostettu Wauvasta 2024; kuntoa ei kerrota.",
-       "url": "https://www.tori.fi/recommerce/forsale/item/50319838",
-       "why": "Ainoa viikon Magic-roskis Uudellamaalla, noin 2 vuotta vanha ja 30 € on selvästi uutta (53,36 €) halvempi. Kysy kunto ja hajut."
-      }
+      "warning": "Uudellamaalla ei ollut Magic-vaipparoskiksia myynnissä 23.–30.11.2026 (haut: magic vaipparoskis, vaipparoskis)."
      }
     }
    ],
@@ -1001,7 +1063,7 @@
   },
   {
    "name": "Vauvan amme",
-   "status": "harkinnassa",
+   "status": "ostettu",
    "method": "ostetaan",
    "timing": "ennen",
    "kela": false,
@@ -1009,30 +1071,30 @@
     {
      "model": "Stokke Flexi Bath kylpyamme ja kylvetystuki -paketti",
      "variant": "Lavender",
-     "price": 58.4,
+     "price": 73,
      "shop": "A-T Lastenturva",
      "url": "https://www.lastenturva.fi/lapselle/stokke-flexi-bath-kylpyamme-ja-kylvetystuki-paketti-lavender-sis-amme-ja-kylvetystuki/p/70403553120021/",
-     "caveat": "Valmistajan verkkokaupassa amme ja kylvetystuki maksavat Black Friday -hintaan 55 €, mutta ei Lavender-värisenä.",
+     "caveat": "A-T Lastenturvan -20 % alennus on päättynyt; valmistajan verkkokaupassa amme ja kylvetystuki maksavat Black Friday -hintaan 55 €, mutta ei Lavender-värisenä.",
      "offers": [
       {
        "shop": "A-T Lastenturva",
-       "price": 58.4,
+       "price": 73,
        "url": "https://www.lastenturva.fi/lapselle/stokke-flexi-bath-kylpyamme-ja-kylvetystuki-paketti-lavender-sis-amme-ja-kylvetystuki/p/70403553120021/",
-       "checked": "2026-11-23",
-       "note": "Flexi Bath + kylvetystuki, Lavender; -20 % (ovh 73 €) 14.12.2026 asti; varastossa 3 kpl."
+       "checked": "2026-11-30",
+       "note": "Flexi Bath + kylvetystuki, Lavender; ei alennusta; varastossa 5 kpl."
       },
       {
        "shop": "Stokke (oma verkkokauppa)",
        "price": 55,
        "url": "https://www.stokke.com/FIN/en-fi/bath/stokke-flexibath/5315.html",
-       "checked": "2026-11-23",
-       "note": "Sisältää kylvetystuen; Black Friday -hinta (ovh 69 €); ei Lavender-väriä (White, Sandy Beige, Ocean Blue); varastossa."
+       "checked": "2026-11-30",
+       "note": "Sisältää kylvetystuen; Black Friday -hinta (ovh 69 €), päättymispäivää ei kerrota; ei Lavender-väriä (White, Sandy Beige, Ocean Blue); varastossa, toimitus 8.12. alkaen."
       },
       {
        "shop": "Crocoliini",
        "price": 73,
        "url": "https://www.crocoliini.fi/category/132/flexi-bath",
-       "checked": "2026-11-23",
+       "checked": "2026-11-30",
        "note": "Erikseen: Flexi Bath 49 € + kylpytuki 24 €; ei alennusta; väriä ei näy kategoriasivulla."
       }
      ],
@@ -1092,24 +1154,32 @@
       {
        "date": "2026-11-23",
        "price": 55
+      },
+      {
+       "date": "2026-11-26",
+       "price": 55
+      },
+      {
+       "date": "2026-11-30",
+       "price": 55
       }
      ],
      "tori": {
-      "checked": "2026-11-23",
+      "checked": "2026-11-30",
       "range": {
-       "max": 35,
-       "min": 35,
-       "n": 1
+       "max": 90,
+       "min": 20,
+       "n": 2
       },
-      "warning": "Pois jätettiin pelkät ammeet (mm. 50302097 25 €, 50124548 4 €), pelkät tuet ja jalat + tuki ilman ammetta (50133720); 50186574 (30 €, Kauklahti) mainitsee ”tukirakenteen”, mutta tuen sisältyminen on epäselvä.",
+      "warning": "Edellinen pick (50259285) ja 50419335 eivät enää näy. Pois jätettiin pelkät ammeet (mm. 50643279 jaloilla, 50519099, 50302097), pelkät tuet ja jalat (50546689), varattu 50429011 sekä 22.11. tai aiemmin julkaistut. Kysy myyjältä kunto ja varmista, että tuki on Flexi Bathin vastasyntyneen tuki.",
       "pick": {
-       "title": "Stokke Flexi Bath kylpyamme (+ kylpytuki 10 €)",
-       "price": 35,
-       "location": "Kauklahti, Espoo",
-       "date": "2026-11-22",
-       "condition": "Siistissä kunnossa; valkoinen; ikää ei kerrota.",
-       "url": "https://www.tori.fi/recommerce/forsale/item/50259285",
-       "why": "Amme 25 € ja siihen kuuluva kylpytuki 10 €, yhteensä 35 € eli noin 20 € alle uuden. Varmista, että tuki on Flexi Bathin vastasyntyneen tuki."
+       "title": "Stokke Flexi Bath kokoontaitettava kylpyamme ja kylpytuki",
+       "price": 20,
+       "location": "Pajamäki, Helsinki",
+       "date": "2026-11-29",
+       "condition": "Amme ja Stokken kylpytuki; kuntoa ja ikää ei kerrota.",
+       "url": "https://www.tori.fi/recommerce/forsale/item/50597139",
+       "why": "Ainoa viikon ilmoitus, jossa amme ja tuki ilman lisäosia, 35 € alle halvimman uuden. Kalliimpi vaihtoehto 50181627 (90 €, Länsi-Herttoniemi, amme + jalat + tuki + tyhjennysletku)."
       }
      }
     }
@@ -1129,70 +1199,70 @@
      "price": 169,
      "shop": "Verkkokauppa.com",
      "url": "https://www.verkkokauppa.com/fi/product/985273/BabyBjorn-Harmony-3D-Mesh-kantoreppu-Black",
-     "caveat": "Verkkokauppa.comin 169 €:n kampanjahinta (enint. 2 kpl/asiakas) päättyy 30.11.; Prisman asiakasomistajahinta on päättynyt.",
+     "caveat": "Verkkokauppa.comin 169 €:n kampanjahinta (enint. 2 kpl/asiakas) päättyy tänään 30.11. klo 23.59, sen jälkeen 185,99 €.",
      "offers": [
       {
        "shop": "Verkkokauppa.com",
        "price": 169,
        "url": "https://www.verkkokauppa.com/fi/product/985273/BabyBjorn-Harmony-3D-Mesh-kantoreppu-Black",
-       "checked": "2026-11-23",
-       "note": "Black, kampanjahinta 30.11. asti (norm. 185,99 €), enint. 2 kpl/asiakas, 6 kpl lähetettävissä"
+       "checked": "2026-11-30",
+       "note": "Black, kampanjahinta 30.11. klo 23.59 asti (norm. 185,99 €), enint. 2 kpl/asiakas, 6 kpl lähetettävissä"
       },
       {
        "shop": "Jollyroom",
        "price": 178.9,
        "url": "https://www.jollyroom.fi/lastentarvikkeet/kantoreput-kantoliinat/kantoreput/babybjorn-harmony-kantoreppu-3d-mesh-musta",
-       "checked": "2026-11-23",
-       "note": "Musta, Black Week -hinta (aik. 219,90 €, ovh 249,90 €), varastossa"
+       "checked": "2026-11-30",
+       "note": "Musta, jäsenhinta (aik. 219,90 €, ovh 249,90 €), varastossa"
       },
       {
        "shop": "Jollyroom",
        "price": 178.9,
        "url": "https://www.jollyroom.fi/lastentarvikkeet/kantoreput-kantoliinat/kantoreput/babybjorn-harmony-kantoreppu-3d-mesh-tummanvihrea",
-       "checked": "2026-11-23",
-       "note": "Tummanvihreä (eri väri), ovh 249,90 €, 7 jäljellä"
+       "checked": "2026-11-30",
+       "note": "Tummanvihreä (eri väri), jäsenhinta, ovh 249,90 €, varastossa"
       },
       {
        "shop": "Prisma",
        "price": 209,
        "url": "https://www.prisma.fi/tuotteet/111144850/babybjorn-vauvan-kantoreppu-harmony-3d-mesh-harmaa-beige-111144850",
-       "checked": "2026-11-23",
-       "note": "Harmaa-beige (eri väri); asiakasomistajahinta päättynyt, verkkokaupan hinta"
+       "checked": "2026-11-30",
+       "note": "Harmaa-beige (eri väri); verkkokaupan hinta, ei asiakasomistajahintaa"
       },
       {
        "shop": "Prisma",
        "price": 209,
        "url": "https://www.prisma.fi/tuotteet/111144861/babybjorn-vauvan-kantoreppu-harmony-3d-mesh-tummanvihrea-111144861",
-       "checked": "2026-11-23",
+       "checked": "2026-11-30",
        "note": "Tummanvihreä (eri väri); verkkokaupan hinta, ei alennusta"
       },
       {
        "shop": "Prisma",
        "price": 219,
        "url": "https://www.prisma.fi/tuotteet/111144848/babybjorn-vauvan-vantoreppu-varmony-3d-mesh-musta-111144848",
-       "checked": "2026-11-23",
+       "checked": "2026-11-30",
        "note": "Musta, verkkokaupan hinta, ei alennusta"
       },
       {
        "shop": "Verkkokauppa.com",
        "price": 178.99,
        "url": "https://hinta.fi/5351005/babybjorn-harmony-3d-mesh-kantoreppu-dark-green",
-       "checked": "2026-11-19",
-       "note": "Dark green (eri väri), hinta.fi:n mukaan, + toimitus 2,99 €; ei tarkistettu 23.11."
+       "checked": "2026-11-30",
+       "note": "Dark green (eri väri), hinta.fi:n mukaan, + toimitus 4,99 €"
       },
       {
        "shop": "CS MEGASTORE",
-       "price": 215.96,
+       "price": 223.37,
        "url": "https://hinta.fi/5351005/babybjorn-harmony-3d-mesh-kantoreppu-dark-green",
-       "checked": "2026-11-19",
-       "note": "Dark green (eri väri), hinta.fi:n mukaan, Tanskasta; ei tarkistettu 23.11."
+       "checked": "2026-11-30",
+       "note": "Dark green (eri väri), hinta.fi:n mukaan, Tanskasta, ilmainen toimitus"
       },
       {
        "shop": "e-ville.com",
        "price": 233.99,
        "url": "https://hinta.fi/5351005/babybjorn-harmony-3d-mesh-kantoreppu-dark-green",
-       "checked": "2026-11-19",
-       "note": "Dark green (eri väri), hinta.fi:n mukaan; ei tarkistettu 23.11."
+       "checked": "2026-11-30",
+       "note": "Dark green (eri väri), hinta.fi:n mukaan, ilmainen toimitus"
       }
      ],
      "history": [
@@ -1251,25 +1321,22 @@
       {
        "date": "2026-11-23",
        "price": 169
+      },
+      {
+       "date": "2026-11-26",
+       "price": 169
+      },
+      {
+       "date": "2026-11-30",
+       "price": 169
       }
      ],
      "tori": {
-      "checked": "2026-11-23",
+      "checked": "2026-11-30",
       "range": {
-       "max": 125,
-       "min": 125,
-       "n": 1
+       "n": 0
       },
-      "warning": "Kantoreppuhakujen tulokset näyttivät vanhentuneilta (uusimmat noin 16.11.), joten uudemmat ilmoitukset voivat puuttua ja ilmoituksen voimassaoloa ei voitu varmistaa.",
-      "pick": {
-       "title": "BabyBjörn Baby Carrier Harmony kantoreppu",
-       "price": 125,
-       "location": "Keskusta - Etu-Töölö, Helsinki",
-       "date": "2026-11-16",
-       "condition": "Murrettu roosa harmailla yksityiskohdilla (3D Mesh); lapsi ei viihtynyt repussa, joten käyttö lienee vähäistä. Ikää ja tarkkaa kuntoa ei mainittu.",
-       "url": "https://www.tori.fi/recommerce/forsale/item/49997491",
-       "why": "Ainoa viikon Harmony-ilmoitus Uudellamaalla, noin 44 € halvempi kuin uutena (169 €); kunto ja ikä kannattaa varmistaa."
-      }
+      "warning": "Uudellamaalla ei 23.–30.11.2026 yhtään Harmony-ilmoitusta; Etu-Töölön ilmoitus (16.11., 110 €) on yhä myynnissä, mutta yli viikon vanha eikä 3D Mesh -kangas varmistunut."
      }
     },
     {
@@ -1278,49 +1345,56 @@
      "price": 149.95,
      "shop": "Wauva",
      "url": "https://www.wauva.com/tuotteemme/cybex-amya-kantoreppu-3-2-15-kg-chocolate-brown/p/526001748/",
-     "caveat": "Hinta.fi:n mukaan Verkkokauppa.comissa 119 € (+5,99 € toimitus) ja Jollyroomissa jäsenille 119,90 € (2 jäljellä), selvästi alle Wauvan 149,95 €.",
+     "caveat": "Verkkokauppa.comissa Amya Magic Black 99,99 € 6.12. asti (enint. 2 kpl); Jollyroomin Chocolate Brown on tilapäisesti loppu.",
      "offers": [
+      {
+       "shop": "Verkkokauppa.com",
+       "price": 99.99,
+       "url": "https://www.verkkokauppa.com/fi/product/1035791",
+       "checked": "2026-11-30",
+       "note": "Magic Black (eri väri); kampanjahinta 6.12. klo 23.59 asti (norm. 149,00 €), enint. 2 kpl/asiakas, yli 25 kpl lähetettävissä, toimitus alk. 5,99 €"
+      },
       {
        "shop": "Wauva",
        "price": 149.95,
        "url": "https://www.wauva.com/tuotteemme/cybex-amya-kantoreppu-3-2-15-kg-chocolate-brown/p/526001748/",
-       "checked": "2026-11-19",
+       "checked": "2026-11-30",
        "note": "Chocolate Brown, ei alennusta, varastossa yli 3 kpl"
       },
       {
        "shop": "Jollyroom",
        "price": 119.9,
        "url": "https://www.jollyroom.fi/lastentarvikkeet/kantoreput-kantoliinat/kantoreput/cybex-amya-kantoreppu-chocolate-brown",
-       "checked": "2026-11-19",
-       "note": "Chocolate Brown, Club Jollyroom -jäsenhinta; muuten 125,90 € (aik. 149,90 €); 2 jäljellä"
+       "checked": "2026-11-30",
+       "note": "Chocolate Brown, Club Jollyroom -jäsenhinta 1.12. klo 00.59 asti; muuten 125,90 € (aik. 149,90 €); tilapäisesti loppu"
       },
       {
        "shop": "Verkkokauppa.com",
        "price": 119,
        "url": "https://hinta.fi/6040966/cybex-amya-kantoreppu-chocolate-brown",
        "checked": "2026-11-19",
-       "note": "Chocolate Brown, hinta.fi:n mukaan, + toimitus 5,99 € (yht. 124,99 €), saatavuus ei tiedossa; ei varmistettu kaupan sivulta"
+       "note": "Chocolate Brown, hinta.fi:n mukaan, + toimitus 5,99 € (yht. 124,99 €), saatavuus ei tiedossa; ei varmistettu kaupan sivulta; ei tarkistettu 26.11. (hinta.fi ei vastannut); ei tarkistettu 30.11."
       },
       {
        "shop": "CS MEGASTORE",
        "price": 139.82,
        "url": "https://hinta.fi/6040966/cybex-amya-kantoreppu-chocolate-brown",
        "checked": "2026-11-19",
-       "note": "Chocolate Brown, hinta.fi:n mukaan, Tanskasta, ilmainen toimitus, varastossa"
+       "note": "Chocolate Brown, hinta.fi:n mukaan, Tanskasta, ilmainen toimitus; ei tarkistettu 26.11.; ei tarkistettu 30.11."
       },
       {
        "shop": "Cybex (oma verkkokauppa)",
        "price": 149.95,
        "url": "https://www.cybex-online.com/fi/fi/p/10108823.html",
-       "checked": "2026-11-19",
-       "note": "Almond Beige (eri väri), varastossa, ilmainen toimitus"
+       "checked": "2026-11-30",
+       "note": "Almond Beige (eri väri), varastossa, ilmainen toimitus, ei alennusta"
       },
       {
        "shop": "A-T Lastenturva",
        "price": 149.95,
        "url": "https://hintaseuranta.fi/muut-lastenhoitotuotteet/cybex-amya-kantoreppu/16648192",
        "checked": "2026-10-29",
-       "note": "Väri ei selvinnyt (hintaseuranta.fi), ilmainen toimitus; ei tarkistettu 16.11. eikä 19.11. (hintaseuranta.fi ei vastannut)"
+       "note": "Väri ei selvinnyt (hintaseuranta.fi), ilmainen toimitus; ei tarkistettu 16.11., 19.11. eikä 26.11. (hintaseuranta.fi ei vastannut); ei tarkistettu 30.11."
       }
      ],
      "history": [
@@ -1375,14 +1449,22 @@
       {
        "date": "2026-11-19",
        "price": 119
+      },
+      {
+       "date": "2026-11-26",
+       "price": 119.9
+      },
+      {
+       "date": "2026-11-30",
+       "price": 99.99
       }
      ],
      "tori": {
-      "checked": "2026-11-19",
+      "checked": "2026-11-30",
       "range": {
        "n": 0
       },
-      "warning": "Uudellamaalla ei 12.–19.11.2026 yhtään Cybex Amya -ilmoitusta (haut: cybex amya, amya kantoreppu)."
+      "warning": "Uudellamaalla ei 23.–30.11.2026 yhtään Cybex Amya -ilmoitusta (haut: cybex amya, amya)."
      }
     }
    ],
@@ -1407,22 +1489,29 @@
        "shop": "A-T Lastenturva",
        "price": 239,
        "url": "https://www.lastenturva.fi/kotiin/stokke-tripp-trapp-syottotuoli/p/854712145/",
-       "checked": "2026-11-23",
-       "note": "Pyökki, ei Black Week -alennusta; Natural, Black, Whitewash, White, Glacier Green ja Heather Mauve varastossa, Vanilla White tilattavissa, Storm Grey, Serene Pink ja Fjord Blue loppu."
+       "checked": "2026-11-30",
+       "note": "Ei alennusta; Natural, Black, Whitewash, White, Glacier Green, Heather Mauve ja Vanilla White varastossa, Storm Grey, Serene Pink ja Fjord Blue loppu."
       },
       {
        "shop": "Wauva",
        "price": 239,
        "url": "https://www.wauva.com/stokke-tripp-trapp-tuoli/p/100101/",
-       "checked": "2026-11-23",
-       "note": "Väri Natural, ei alennusta, varastossa 3 kpl."
+       "checked": "2026-11-30",
+       "note": "Natural, ei alennusta, varastossa 3 kpl."
       },
       {
        "shop": "Crocoliini",
        "price": 239,
        "url": "https://www.crocoliini.fi/product/3913/stokke-tripp-trapp-syottotuoli",
-       "checked": "2026-11-23",
-       "note": "Ei alennusta; useimmat värit varastossa (myös Storm Grey), Natural, Warm Brown ja Heather Mauve tilaustuotteita (21 pv), Serene Pink loppu."
+       "checked": "2026-11-30",
+       "note": "Ei alennusta; useimmat värit varastossa, Natural, Warm Brown ja Heather Mauve tilaustuotteita (21 pv), Serene Pink loppu."
+      },
+      {
+       "shop": "Stokke (oma verkkokauppa)",
+       "price": 239,
+       "url": "https://www.stokke.com/FIN/en-fi/category/high-chairs/tripp-trapp",
+       "checked": "2026-11-30",
+       "note": "Alkaen 239 €; Black Friday -alennus vain valituille paketeille, viikonlopun kaupanpäällinen pehmuste (päättymispäivää ei kerrota)."
       }
      ],
      "history": [
@@ -1481,24 +1570,32 @@
       {
        "date": "2026-11-23",
        "price": 239
+      },
+      {
+       "date": "2026-11-26",
+       "price": 239
+      },
+      {
+       "date": "2026-11-30",
+       "price": 239
       }
      ],
      "tori": {
-      "checked": "2026-11-23",
+      "checked": "2026-11-30",
       "range": {
-       "max": 200,
+       "max": 215,
        "min": 25,
-       "n": 20
+       "n": 27
       },
-      "warning": "Pois jätettiin varatut, pelkät osat, usean tuolin erä (50136036) ja 15.11. tai aiemmin julkaistut; 50257229 ja 50122086 ovat vanhaa mallia. Osa hakusivuista näytti vanhentunutta dataa, joten gone-luku on arvio.",
+      "warning": "Edellinen pick (50314933) ei enää näy. Pois jätettiin varatut (50616433), mallittomat \"Stokke syöttötuoli\" -ilmoitukset (50640346), 50568102 (ei merkkiä) ja 22.11. tai aiemmin julkaistut; mukana myös tuolipaketit (50561609, 50521277, 50522842, 50369737). Osa hakusanoista palautti vanhentuneen tuloksen, joten gone-luku on arvio.",
       "pick": {
-       "title": "Stokke Tripp Trapp varusteilla",
-       "price": 200,
-       "location": "Lähderanta, Espoo",
-       "date": "2026-11-23",
-       "condition": "Vuoden 2021 tuoli, myyjän mukaan erittäin hyvässä kunnossa; mukana Baby Set ja Stokken pöytä (tarjotin).",
-       "url": "https://www.tori.fi/recommerce/forsale/item/50314933",
-       "why": "Ainoa, jossa ikä ja hyvä kunto kerrotaan, ja mukana Baby Set ja tarjotin; 39 € alle pelkän uuden tuolin. Vaihtoehdot: 50251406 (150 €, Oulunkylä, uusin malli, vähällä käytöllä, ei lisäosia mainittu) ja 49997613 (165 €, Kannelmäki, valkoinen uusi malli + Baby Set)."
+       "title": "uusi malli tripp trapp - tuoli tummanruskea",
+       "price": 130,
+       "location": "Etelä-Leppävaara, Espoo",
+       "date": "2026-11-28",
+       "condition": "Uudempaa mallia, myyjän mukaan hyvässä kunnossa; ikää ei kerrota, ei lisävarusteita.",
+       "url": "https://www.tori.fi/recommerce/forsale/item/50521927",
+       "why": "Uudempi malli ja hyvä kunto, 109 € alle uuden. Vaihtoehdot: 50460975 (165 €, Myyrmäki, uusi malli, erinomainen kunto, pieni kulumajälki) ja 50607756 (130 €, Lippajärvi, harmaa puu, kuntoa ei näkynyt)."
       }
      }
     }
@@ -1517,42 +1614,42 @@
      "price": 169,
      "shop": "Najell",
      "url": "https://najell.com/fi-fi/p/sleepcarrier-volume-5-mocha-brown",
-     "caveat": "Mocha Brownia ei saatu tarkistettua (Najellin tuotesivu ei vastaa eikä väriä ole Najellin valikoimassa); muita värejä Najellilla 169 €, Ozbabyllä ja Wauvalla 179 €, eikä Black Week -alennusta näy.",
+     "caveat": "Mocha Brownia ei saatu tarkistettua (Najellin tuotesivu ei vastaa eikä väriä ole valikoimassa); muita värejä Najellilla 169 €, Wauvan Matte Black on loppuunmyyty, eikä Black Week -alennusta näy.",
      "offers": [
       {
        "shop": "Najell",
        "price": 169,
        "url": "https://najell.com/fi-fi/p/sleepcarrier-volume-5-mocha-brown",
        "checked": "2026-11-05",
-       "note": "Mocha Brown; loppuunmyyty 5.11.2026 (viimeksi 169 €); sivu ei vastannut 16.11., 19.11. eikä 23.11., ei tarkistettu 23.11."
+       "note": "Mocha Brown; loppuunmyyty 5.11.2026 (viimeksi 169 €); sivu ei vastannut 16.11.–30.11., ei tarkistettu 30.11."
       },
       {
        "shop": "Najell (muut värit)",
        "price": 169,
        "url": "https://najell.com/en-fi/c/shop/sleep",
-       "checked": "2026-11-23",
-       "note": "Vol. 5 värit Boucle White, Boucle Espresso, Oat Beige, Leopard Cream (eri värit); Mocha Brownia ei listassa; varastotilanne ei näy; ei Black Week -alennusta pesälle."
+       "checked": "2026-11-30",
+       "note": "Vol. 5 värit Boucle White, Boucle Espresso, Oat Beige, Leopard Cream (eri värit); Mocha Brownia ei listassa; ei alennusta; varastotilanne ei näy."
       },
       {
        "shop": "Ozbaby",
        "price": 179,
        "url": "https://www.ozbaby.fi/lapsen-kanssa-liikkuminen/najell-sleepcarrier-vol-5-kantokassi-oat-beige/p/N32605901/",
        "checked": "2026-11-23",
-       "note": "Oat Beige (eri väri); ei alennusta; varastossa 3 kpl. Myös Agave Green -väri valikoimassa (hintaa ei saatu)."
+       "note": "Oat Beige (eri väri); ei alennusta 23.11.; sivu ei palauttanut tietoja, ei tarkistettu 30.11."
       },
       {
        "shop": "Wauva",
        "price": 179,
        "url": "https://www.wauva.com/tuotteemme/najell-sleepcarrier-vol-5-kantokassi-unipesa-matte-black/p/N326004/",
-       "checked": "2026-11-23",
-       "note": "Matte Black (eri väri); ei alennusta; loppuerä, varastossa 2 kpl."
+       "checked": "2026-11-30",
+       "note": "Matte Black (eri väri); ei alennusta; nyt loppuunmyyty (poistuva tuote)."
       },
       {
        "shop": "Stockmann",
        "price": 179,
        "url": "https://www.stockmann.com/najell-najell-sleepcarrier-vol.5-kantokassi/2038120622.html",
        "checked": "2026-11-16",
-       "note": "Matte Black (eri väri); myyjä A-T Lastenturva; tilataan toimittajalta; sivu ei vastannut 19.11. eikä 23.11., ei tarkistettu 23.11."
+       "note": "Matte Black (eri väri); myyjä A-T Lastenturva; sivu ei vastannut 19.11.–30.11., ei tarkistettu 30.11."
       }
      ],
      "history": [
@@ -1579,21 +1676,29 @@
       {
        "date": "2026-11-23",
        "price": 169
+      },
+      {
+       "date": "2026-11-26",
+       "price": 169
+      },
+      {
+       "date": "2026-11-30",
+       "price": 169
       }
      ],
      "tori": {
-      "checked": "2026-11-23",
+      "checked": "2026-11-30",
       "range": {
        "max": 155,
        "min": 140,
        "n": 3
       },
-      "warning": "Patja on kiinteä, joten käytetyn pesän hygienia kannattaa varmistaa (pesu, tahrat). Kaikki kolme ilmoitusta näyttävät alun perin lokakuussa julkaistuilta ja nyt päivitetyiltä; kaksi muuta ovat Leopard Cream -värisiä (155 €).",
+      "warning": "Patja on kiinteä, joten käytetyn pesän hygienia kannattaa varmistaa (pesu, tahrat). Samat kolme ilmoitusta jatkuvat päivitettyinä; Hiekkaharjun 130 €:n Oat Beige -kantokoppa (50102530) ei vieläkään kerro, onko se vol. 5 vai X.",
       "pick": {
        "title": "Najell sleepcarrier vol.5",
        "price": 140,
        "location": "Etelä-Leppävaara, Espoo",
-       "date": "2026-11-22",
+       "date": "2026-11-29",
        "condition": "Hyvä, vähällä käytöllä",
        "url": "https://www.tori.fi/recommerce/forsale/item/48660874",
        "why": "Varmasti vol. 5, ostettu uutena kesäkuussa 2026 ja käytetty vähän; halvin vol. 5 -ilmoitus. Väri ei selviä ilmoituksesta."
@@ -1618,15 +1723,15 @@
        "shop": "Crocoliini",
        "price": 59,
        "url": "https://www.crocoliini.fi/product/1886/stokke-tripp-trapp-baby-set",
-       "checked": "2026-11-23",
+       "checked": "2026-11-30",
        "note": "Stokke Tripp Trapp Baby Set ilman tarjotinta ja pehmusteita; ei alennusta; Black, Storm Grey ja Vanilla White varastossa, muut värit tilaustuotteita (21 pv)."
       },
       {
        "shop": "Stokke (oma verkkokauppa)",
        "price": 59,
        "url": "https://www.stokke.com/FIN/en-fi/accessories/tripp-trapp-accessories/6500.html",
-       "checked": "2026-11-23",
-       "note": "Baby Set ilman tarjotinta ja pehmusteita; ei alennusta; varastossa."
+       "checked": "2026-11-30",
+       "note": "Baby Set ilman tarjotinta ja pehmusteita; ei alennusta; varastossa, toimitus 8.12. alkaen."
       }
      ],
      "history": [
@@ -1665,24 +1770,32 @@
       {
        "date": "2026-11-23",
        "price": 59
+      },
+      {
+       "date": "2026-11-26",
+       "price": 59
+      },
+      {
+       "date": "2026-11-30",
+       "price": 59
       }
      ],
      "tori": {
-      "checked": "2026-11-23",
+      "checked": "2026-11-30",
       "range": {
-       "max": 70,
+       "max": 80,
        "min": 20,
-       "n": 14
+       "n": 11
       },
-      "warning": "Pois jätettiin varatut, mallittomat \"Stokke baby set\" -ilmoitukset (50212350, 50208966), pelkät osat, tuolipaketit ja 15.11. tai aiemmin julkaistut. Useimmissa ei kerrota versiota; vanhempi Baby Set ei välttämättä sovi erikseen ostettavan Stokke Trayn kanssa. Pese pehmusteet ennen käyttöä.",
+      "warning": "Edellinen pick (50457975) ei enää näy. Pois jätettiin varatut, Steps-mallin setit, tuolipaketit ja 22.11. tai aiemmin julkaistut; 50381288 on V1. Useimmissa ei kerrota versiota; pese pehmusteet ennen käyttöä. Gone-luku on arvio, koska hakusanat vaihtelivat.",
       "pick": {
-       "title": "Stokke tripp trapp baby set ja tarjotin",
-       "price": 60,
-       "location": "Röykkä, Nurmijärvi",
-       "date": "2026-11-23",
-       "condition": "Baby Set myyjän mukaan oikein hyvässä kunnossa; tarjottimessa vähän käytön jälkiä mutta puhdas. Versiota ei kerrota.",
-       "url": "https://www.tori.fi/recommerce/forsale/item/50313708",
-       "why": "Hyvä kunto ja mukana tarjotin samaan hintaan kuin pelkkä uusi Baby Set. Vaihtoehdot: 50124766 (45 €, Kaitaa, valkoinen V3 + pehmuste, pientä likaa) ja 50238235 (70 €, Kirkkonummi, V3 + valjaat, kuin uusi)."
+       "title": "Stokke Tripp Trapp Baby Set ja kuviolliset pehmusteet",
+       "price": 35,
+       "location": "Vartioharju, Helsinki",
+       "date": "2026-11-30",
+       "condition": "Myyjän mukaan siisti ja ehjä; valkoinen selkänoja ja turvakaari sekä kuviolliset pehmusteet, versiota ja ikää ei kerrota.",
+       "url": "https://www.tori.fi/recommerce/forsale/item/50629837",
+       "why": "Siisti ja ehjä, mukana pehmusteet, 24 € alle pelkän uuden Baby Setin. Vaihtoehdot: 50535540 (75 €, Kaitaa, harmaa + tarjotin, hyvä käytetty kunto) ja 50615701 (40 €, Taka-Töölö, siisti)."
       }
      }
     }
@@ -1691,7 +1804,7 @@
   },
   {
    "name": "Sivuvaunusänky",
-   "status": "harkinnassa",
+   "status": "ostettu",
    "method": "ostetaan",
    "timing": "ennen",
    "alts": [
@@ -1707,8 +1820,8 @@
        "shop": "Ensipeti",
        "price": 85,
        "url": "http://ensipeti.fi/product/55/ensisanky",
-       "checked": "2026-11-23",
-       "note": "Ensisänky musta tai valkoinen, vuokra 4 kk (ilmainen palautus); patja +8 €; noutopistetoimitus ilmainen vähintään 85 €:n tilauksiin; ei Black Friday -tarjousta"
+       "checked": "2026-11-30",
+       "note": "Ensisänky musta tai valkoinen, vuokra 4 kk; patja +8 €; toimitus 2–5 arkipäivää; ei tarjousta"
       }
      ],
      "history": [
@@ -1767,14 +1880,22 @@
       {
        "date": "2026-11-23",
        "price": 85
+      },
+      {
+       "date": "2026-11-26",
+       "price": 85
+      },
+      {
+       "date": "2026-11-30",
+       "price": 85
       }
      ],
      "tori": {
-      "checked": "2026-11-23",
+      "checked": "2026-11-30",
       "range": {
        "n": 0
       },
-      "warning": "Uudellamaalla ei ollut Ensipetin Ensisänky-ilmoituksia 16.–23.11.2026; haku \"ensisänky\" tuo vain muiden merkkien kehtoja ja vuokrailmoituksia, eikä haku \"ensipeti\" tuonut sänkyjä. Jos ostat käytetyn sängyn, hanki hygieniasyistä uusi patja."
+      "warning": "Uudellamaalla ei ollut Ensipetin Ensisänky-ilmoituksia 23.–30.11.2026; haku \"ensisänky\" tuo vain muiden merkkien kehtoja ja vuokrailmoituksia, eikä haku \"ensipeti\" tuonut sänkyjä. Jos ostat käytetyn sängyn, hanki hygieniasyistä uusi patja."
      }
     }
    ],
@@ -1793,28 +1914,28 @@
      "price": 99.9,
      "shop": "Wauva",
      "url": "https://www.wauva.com/tuotteemme/elodie-details-hoitolaukku-wide-black/p/50670212120NA/",
-     "caveat": "Booztilla Black Week -alennus -25 % (74,93 €); Wauvalla poistuva tuote, 1 kpl jäljellä 99,90 €:lla.",
+     "caveat": "Wauvalla loppuunmyyty; Booztilla taas -25 % (74,93 €), kampanjan kestoa ei tiedetä.",
      "offers": [
       {
        "shop": "Boozt",
        "price": 74.93,
        "url": "https://www.boozt.com/eu/en/elodie-details/changing-bag-wide-frame-black_32746749/228916157",
-       "checked": "2026-11-23",
-       "note": "Changing Bag Wide Frame, Black; Deal -25 % (ovh 99,90 €), varastossa"
+       "checked": "2026-11-30",
+       "note": "Changing Bag Wide Frame, Black; -25 % Deal (ovh 99,90 €), päättymispäivää ei kerrottu; varastossa."
       },
       {
        "shop": "Wauva",
        "price": 99.9,
        "url": "https://www.wauva.com/tuotteemme/elodie-details-hoitolaukku-wide-black/p/50670212120NA/",
-       "checked": "2026-11-23",
-       "note": "Poistuva tuote, 1 kpl varastossa; ei alennusta"
+       "checked": "2026-11-30",
+       "note": "Loppuunmyyty (poistuva tuote); ei alennusta."
       },
       {
        "shop": "Elodie Details (oma verkkokauppa)",
        "price": 99.9,
        "url": "https://www.elodiedetails.com/en/bags/changing-bags/changing-bag-wide-frame-black_1",
-       "checked": "2026-11-23",
-       "note": "Changing Bag Wide Frame, Black; ei alennusta, varastossa; toimitusta Suomeen ei varmistettu"
+       "checked": "2026-11-30",
+       "note": "Changing Bag Wide Frame, Black; ei alennusta; varastossa; toimitusta Suomeen ei varmistettu."
       }
      ],
      "history": [
@@ -1869,14 +1990,22 @@
       {
        "date": "2026-11-23",
        "price": 74.93
+      },
+      {
+       "date": "2026-11-26",
+       "price": 99.9
+      },
+      {
+       "date": "2026-11-30",
+       "price": 74.93
       }
      ],
      "tori": {
-      "checked": "2026-11-23",
+      "checked": "2026-11-30",
       "range": {
        "n": 0
       },
-      "warning": "Uudellamaalla ei ollut 16.–23.11.2026 yhtään Elodie Details Wide -hoitolaukkua (haut: elodie hoitolaukku, elodie details wide); viikon Elodie-ilmoitukset ovat lämpöpusseja, rataspeitto ja muita tarvikkeita."
+      "warning": "Uudellamaalla ei 23.–30.11.2026 yhtään Elodie Details Wide -hoitolaukkua (haut: elodie hoitolaukku, elodie details wide); viikon Elodie-ilmoitukset ovat lämpöpusseja, rataspeitto ja muita tarvikkeita."
      }
     }
    ],
@@ -2097,17 +2226,12 @@
   }
  ],
  "meta": {
-  "lastRun": "2026-11-23T18:05:20+02:00",
+  "lastRun": "2026-11-30T18:06:21+02:00",
   "campaigns": [
-   {
-    "end": "2026-11-29",
-    "name": "Jollyroom Black Week",
-    "note": "Vahvistettu: Jollyroom.fi:n Black Week ma 23.11.–su 29.11.2026 (jollyroom.fi/blackweek); alennusprosentteja ei kerrottu."
-   },
    {
     "end": "2026-11-30",
     "name": "Black Friday 27.11. / Cyber Monday 30.11.",
-    "note": "Prisma vahvistaa Black Friday 27.11.2026 ja Cyber Monday 30.11.2026; Verkkokauppa.com: hinnat alenevat viimeisen kerran ma 30.11. Wauva ja A-T Lastenturva ovat avanneet Black Friday -kampanjasivut (päiviä ei saatu)."
+    "note": "Prisma vahvistaa Black Friday 27.11.2026 ja Cyber Monday 30.11.2026; Verkkokauppa.com: hinnat alenevat viimeisen kerran ma 30.11. Cybexin ja A-T Lastenturvan kampanjat päättyvät 30.11. illalla."
    },
    {
     "end": "2026-12-01",
@@ -2117,7 +2241,7 @@
    {
     "end": "2027-01-10",
     "name": "Joulun jälkeiset alennukset",
-    "note": "Arvio: välipäivien alet alkavat yleensä joulun jälkeen; kauppakohtaisia päivämääriä vuodelle 2026–27 ei vielä julkaistu (tarkistettu 23.11.)."
+    "note": "Arvio: välipäivien alet alkavat yleensä joulun jälkeen; kauppakohtaisia päivämääriä vuodelle 2026–27 ei vielä julkaistu (tarkistettu 30.11.)."
    }
   ]
  }
